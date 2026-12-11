@@ -7,7 +7,7 @@ Pomfret Voices is a public archive of diversity, equity, and inclusion at Pomfre
 - **Shipped:** the site build and fact checks from spring 2026, moved into this repo on September 21; plain-English comments and bug fixes (#2, #3, Oct 1). The site is not published.
 - **Open:** no open pull requests and no code changes since October 1. Content is still hardcoded and Sanity is not connected. Publishing needs the client office's and the school's approval.
 - **Next:** not set in this repo. Confirm the next version's scope with the client office before building.
-- **Waiting on:** not clear. The case may be paused; check with Cayden before starting new work.
+- **Waiting on:** not active right now, but it may be soon. Check with Cayden before starting new work.
 
 ## Club workflow
 
