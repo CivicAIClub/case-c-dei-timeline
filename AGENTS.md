@@ -2,6 +2,13 @@
 
 Pomfret Voices is a public archive of diversity, equity, and inclusion at Pomfret School, founded in 1894. It brings together a timeline, Humans of Pomfret profiles, Heads of School, magazine archives, Schwartz Visiting Fellows, a bilingual QR campus tour, an AI bias module, and a protected admin QR generator as a companion to pomfret.org.
 
+## Status (as of December 11, 2026)
+
+- **Shipped:** the site build and fact checks from spring 2026, moved into this repo on September 21; plain-English comments and bug fixes (#2, #3, Oct 1). The site is not published.
+- **Open:** no open pull requests and no code changes since October 1. Content is still hardcoded and Sanity is not connected. Publishing needs the client office's and the school's approval.
+- **Next:** not set in this repo. Confirm the next version's scope with the client office before building.
+- **Waiting on:** not clear. The case may be paused; check with Cayden before starting new work.
+
 ## Club workflow
 
 - This is the standalone `CivicAIClub/case-c-dei-timeline` repo. Paths start at its root. There is no `projects/` folder. The old `Civic-AI-Github-Repository` is archived; do not edit it.
